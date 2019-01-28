@@ -1,10 +1,6 @@
 When we say "Arduino", we mean two things: hardware and software.
 
-
 [![Arduino Tool Chain](Images/arduino_toolchain.jpg)](Images/arduino_toolchain.jpg)
-
-
-*TBD: Add a photo showing the laptop with the Arduino IDE full screen, the USB cable, the Arduino Uno and the breadboard*
 
 The **hardware** part is the board, such as for example the [Arduino Uno](https://store.arduino.cc/arduino-uno-rev3) board, which contains a microcontroller and some additional circuitry for supplying power to the microcontroller and for allowing the microcontroller to communicate with the laptop over the USB cable. A microcontroller is a microchip which contains everything you need for running your own programs. You can think of the microcontroller as a very small, very cheap and very underpowered tiny computer.
 
