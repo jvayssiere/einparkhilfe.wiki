@@ -10,7 +10,7 @@ The circuit remains the same, the full program is given below. We have added a l
 
 **The code:** 
 
-Due to the large size of the program, we did not insert it here but you can browse the source code [directly in the repository](https://github.com/jvayssiere/einparkhilfe/blob/master/einparkhilfe_complete/).
+Due to the large size of the program, we did not insert it here but you can browse the source code [directly in the repository](https://github.com/jvayssiere/einparkhilfe/blob/master/einparkhilfe_complete/einparkhilfe_complete.ino).
 
 
 **Wiring diagram**
