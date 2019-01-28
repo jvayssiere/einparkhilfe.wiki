@@ -86,3 +86,6 @@ void loop() {
 
 **Troubleshooting tips:**
 * If you have the bare the DHT11 sensor in your hands and not the sensor mounted on a breakout board, the pins may be in a different configuration!
+
+**Next Step:** [Step 14 - Full project](Step-14---Full-project)
+

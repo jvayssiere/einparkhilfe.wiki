@@ -14,4 +14,5 @@ Content:
 * [Step 11 - LCD display](Step-11---Add-a-LCD-display)
 * [Step 12 - Interrupts](Step-12---Push-button-and-interrupts)
 * [Step 13 - Temperature sensor](Step-13---Temperature-and-humidity-sensor)
+* [Step 14 - Full project](Step-14---Full-project)
 

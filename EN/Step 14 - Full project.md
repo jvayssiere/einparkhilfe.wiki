@@ -1,11 +1,11 @@
 Now that we have seen how all the different components of our solution work, let's put them all to work together.
 
-The circuit remains the same, the full program is given below. We have added a lot of (wha we hope are) useful comments in the program with additional details and references.
+The circuit remains the same, the full program is given below. We have added a lot of (what we hope are) useful comments in the program with additional details and references.
 
 **Here's what to do:**
 
 1. Keep the breadboard and the circuits you have already built.
-1. Upload the einparkhilfe_complete.ino program.
+1. Upload the [einparkhilfe_complete.ino](https://github.com/jvayssiere/einparkhilfe/blob/master/einparkhilfe_complete/) program.
 1. Enjoy!
 
 **The code:** 
