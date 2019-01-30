@@ -44,12 +44,12 @@ Here's all the hardware you need for this tutorial:
 * A full-size breadboard (830 pins). A smaller breadboard may work too but the wiring will be very messy.
 * 3 LEDs, ideally red, yellow and green
 * 3 resistors with a value of 220 Ohm
-* One HC-SR04 ultrasound distance measurement sensor
+* One [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) ultrasound distance measurement sensor
 * One piezo buzzer
 * One linear potentiometer. Value at least 1k Ohm, ideally more.
 * One LCD display (2 lines of 16 characters each) with a I2C extension board attached at the back (the extension board is knownl as LCM1602).
 * One push button
-* One DHT11 combined temperature / humidity sensor (DHT22 will work too).
+* One [DHT11](https://www.mouser.com/ds/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf) combined temperature / humidity sensor (DHT22 will work too).
 
 **How to ask questions or give feedback**
 
