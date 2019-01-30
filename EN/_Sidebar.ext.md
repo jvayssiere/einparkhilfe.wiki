@@ -1,6 +1,6 @@
 Content:
 
-* [Home](Welcome-to-the-Arduino-tutorial)
+* [Home](Welcome-to-the-Einparkhilfe-Arduino-Tutorial)
 * [Step 1 - Arduino IDE](Step-1---Install-the-Arduino-IDE)
 * [Step 2 - Upload "Blink"](Step-2---Open-and-upload-the-"Blink"-Arduino-program)
 * [Step 3 - Modify “Blink”](Step-3---Modify-the-“Blink”-Arduino-program)

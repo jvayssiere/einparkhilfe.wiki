@@ -1,5 +1,3 @@
-Welcome to the "Einparkhilfe" Arduino Tutorial.
-
 [![](Images/arduino_tutorial_bobby_car_banner.jpg)](Images/arduino_tutorial_bobby_car_banner.jpg)
 
 
@@ -11,11 +9,11 @@ This is (yet another) beginner-level Arduino tutorial that takes people from zer
 
 **How can I start straight away?**
 
-Jump to [Step 1](Step-1---Install-the-Arduino-IDE)**
+Jump to [Step 1](Step-1---Install-the-Arduino-IDE)
 
 **How can this tutorial be used?**
 
-We created this tutorial so that it can be taught in about 3 hours in a classroom-style setting. We tried it successfully in different makerspaces in Germany such as the [Makerspace Rhein-Neckar](https://makerspace-rheinneckar.de/) in Ludwigshafen and the [CoMakingSpace](https://comakingspace.org/) in Heildelberg.
+We created this tutorial so that it can be taught in about 3 hours in a classroom-style setting. We already delivered it multiple times in different makerspaces in Germany such as the [Makerspace Rhein-Neckar](https://makerspace-rheinneckar.de/) in Ludwigshafen and the [CoMakingSpace](https://comakingspace.org/) in Heildelberg.
 
 It should definitely be possible to follow this tutorial online provided you have access to the hardware listed below under "Bill of Material".
 
