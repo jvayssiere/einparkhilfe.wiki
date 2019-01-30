@@ -1,6 +1,4 @@
-Welcome!
-
-Here you can find many things including:
+This tutorial is available in German and English:
 
 * Our [Arduino Tutorial in English](Welcome-to-the-Arduino-tutorial).
 * Das selbe [Tutorial auf Deutsch](Einstieg-in-das-Tutorial).
