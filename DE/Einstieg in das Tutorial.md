@@ -3,15 +3,13 @@
 
 **Worum geht's?**
 
-This is (yet another) beginner-level Arduino tutorial that takes people from zero to building and understanding a simple "einparkhilfe" system using a ultrasound distance measurement sensor, an Arduino Uno microcontroller board and various other common components.
-
-"Einparkhilfe" is the German word for what is also known as a "reversing radar" or "parking radar", i.e. a system installed in a car for sensing the proximity of other cars and obstacles in order to help the driver reverse-park the car.
+In diesem Kurs kannst du lernen, wie man ohne Vorkenntnisse eine einfache "Einparkhilfe" 
+mit einem Ultraschall Entfernungsmesser, einem Arduino Uno Mikrocontroller
+und einigen weiteren Kopmonenten bauen kann.
 
 **Willst du direkt starten?**
 
 [Beginne mit Schritt 1](Schritt-1---Die-Arduino-IDE-installieren)
-
-**Wie kann ich das Tutorial nutzen?**
 
 Das Tutorial ist für einen ungefähr dreistündingen Kurs ausgelegt, den wir so schon mehrere Male in verschiedenen Makerspaces angeboten haben,
 z.B. dem [Makerspace Rhein-Neckar](https://makerspace-rheinneckar.de/) in Ludwigshafen und dem [CoMakingSpace](https://comakingspace.org/) in Heildelberg.
