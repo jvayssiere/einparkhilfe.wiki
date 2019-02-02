@@ -1,6 +1,6 @@
 Der Begriff **Arduino** ist zunächst ein Synonym für zwei Komponenten: **Hardware** und **Software**
 
-*TBD: Add a photo showing the laptop with the Arduino IDE full screen, the USB cable, the Arduino Uno and the breadboard*
+[![Arduino Tool Chain](Images/arduino_toolchain.jpg)](Images/arduino_toolchain.jpg)
 
 Die **Hardware-Komponente** ist zum Beispiel der Arduino Uno - 
 eine kleine Platine mit einem Microcontroller und weiteren Schaltkreisen 
@@ -28,6 +28,5 @@ Das ist besonders hilfreich bei der Fehlerbehebung.
 ### Tipps zur Fehlerbehebung:
 * Stelle sicher, dass du für die Installation auch Administrationsrechte auf deinem Laptop hast.
 Für Windows Nutzer ohne Administrationsrechte gibt es auf der Downloadseite auch eine .zip Datei mit der Arduino IDE.
-* *TBD: Say something about the Web IDE?*
 
 ### Nächster Schritt: [Schritt 2 - Lade das erste Programm](Schritt-2---Lade-das-erste-Programm)
