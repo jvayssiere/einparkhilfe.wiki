@@ -110,3 +110,5 @@ Bleibt gleich zu Schritt 7.
 
 ### Tipps zur Fehlerbehebung:
 * ...
+
+### Nächster Schritt: [Schritt 9 - Summer](Schritt-9---Nutze-einen-Summer)

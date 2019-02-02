@@ -133,3 +133,5 @@ void loop() {
 
 ### Tipps zur Fehlerbehebung:
 * ...
+
+### Nächster Schritt: [Schritt 11 - LCD Display](Schritt-11---Nutze-ein-LCD-Display)

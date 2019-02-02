@@ -82,3 +82,5 @@ void loop() {
 
 ### Tipps zur Fehlerbehebung
 * Die Pins können eine andere Reihenfolge haben, wenn man nur den DHT11 Sensor ohne Breakout-Board (Die kleine Platine, auf dem sich der Sensor befindet) hat.
+
+### Nächster Schritt: [Schritt 14 - Das komplette Projekt](Schritt-14---Das-komplette-Projekt)

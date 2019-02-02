@@ -105,3 +105,5 @@ void loop() {
 ### Tipps zur Fehlebehebung
 * Ist der Summer richtig herum angeschlossen?
 Achte darauf, welche Seite mit GND und welche mit dem Ausgangspin am Arduino verbunden ist.
+
+### Nächster Schritt: [Schritt 10 - Potentiometer](Schritt-10---Nutze-ein-Potentiometer)

@@ -30,3 +30,4 @@ void loop() {
 * Hast du das Programm nach den Modifikationen wieder auf den Arduino geladen?
 * Wurde der Upload auf den Arduino erfolgreich beendet?
 
+### Nächster Schritt [Schritt 4 - Externe LED](Schritt-4---Nutze-Blink-mit-einer-externen-LED-und-einem-Breadboard)

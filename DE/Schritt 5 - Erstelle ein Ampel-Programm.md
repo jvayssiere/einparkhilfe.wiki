@@ -51,3 +51,5 @@ void loop() {
 * Sind alle LEDs mit GND verbunden?
     * An manchen Breadboards ist die Querreihe für die Verbindung mit GND in der Mitte unterbrochen.
 
+### Nächster Schritt: [Schritt 6 - Serial](Schritt-6---Sende-Informationen-zum-Laptop)
+

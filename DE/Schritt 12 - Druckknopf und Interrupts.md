@@ -89,3 +89,5 @@ void loop() {
 * Wenn beim Kompilieren die Fehlermeldung `‘digitalPinToInterrupt’ was not declared in this scope` auftritt, kann man versuchen
     * statt `attachInterrupt(digitalPinToInterrupt(KNOPF), knopfGedrueckt, FALLING);`
     * direkt `attachInterrupt(KNOPF, knopfGedrueckt, FALLING);` zu nutzen
+
+### Nächster Schritt: [Schritt 13 - DHT11 Sensor](Schritt-13---Temperatur-und-Luftfeuchtigkeitssensor)

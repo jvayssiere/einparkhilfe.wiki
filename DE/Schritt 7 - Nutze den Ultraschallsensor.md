@@ -75,3 +75,5 @@ void loop() {
 
 ### Tipps zur Fehlerbehebung:
 * Sind `Trigger` und `Echo` richtig angeschlossen (nicht vertauscht)? 
+
+### Nächster Schritt: [Schritt 8 - Funktion ertstellen](Schritt-8---Erstelle-eine-Funktion)

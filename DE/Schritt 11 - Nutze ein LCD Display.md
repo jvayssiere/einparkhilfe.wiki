@@ -152,3 +152,5 @@ void loop() {
 ### Tipps zur Fehlerbehebung:
 * Falls man auf dem Display nichts erkennen sollte, kann ein zu niedriger Kontrast des Displays dafür Schuld sein.
 Den Kontrast kannst du mit einem kleinen Schraubenzieher an dem Potentiometer auf der Rückseite des Displays einstellen.
+
+### Nächster Schritt: [Schritt 12 - Interrupts](Schritt-12---Druckknopf-und-Interrupts)

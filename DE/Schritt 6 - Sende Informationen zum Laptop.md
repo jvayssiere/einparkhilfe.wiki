@@ -57,3 +57,6 @@ Bleibt gleich zu Schritt 5.
 
 ### Tipps zur Fehlerbehebung:
 * Stelle sicher, dass du in `Seriel.begin()` und im Seriellen Monitor die gleiche Geschwindigkeit eingestellt hast.
+
+
+### Nächster Schritt: [Schritt 7 - Ultraschallsensor](Schritt-7---Nutze-den-Ultraschallsensor)

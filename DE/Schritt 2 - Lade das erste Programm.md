@@ -22,3 +22,5 @@ Board richtig funktionieren. Wir gehen dabei davon aus, dass du einen Arduino Un
 * Hast du den richtigen Port gewählt? Siehe **Punkt 4**.
 * Ist der Arduino per USB an den Laptop angeschlossen?
 * Benutzt du ein "gutes" USB Kabel? Manche USB Kabel liefern nur Strom, können aber keine Daten übetragen.
+
+### Nächster Schritt: [Schritt 3 - Modifiziere das "Blink" Programm](Schritt-3---Modifiziere-das-“Blink”-Programm)

@@ -43,3 +43,4 @@ void loop() {
 ### Tipps zur Fehlerbehebung
 * Ist das längere Bein der LED mit dem Ausgang (Pin 9) des Arduino verbunden?
 
+### Nächster Schritt: [Schritt 5 - Ampel](Schritt-5---Erstelle-ein-Ampel-Programm)

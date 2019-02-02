@@ -30,3 +30,4 @@ Das ist besonders hilfreich bei der Fehlerbehebung.
 Für Windows Nutzer ohne Administrationsrechte gibt es auf der Downloadseite auch eine .zip Datei mit der Arduino IDE.
 * *TBD: Say something about the Web IDE?*
 
+### Nächster Schritt: [Schritt 2 - Lade das erste Programm](Schritt-2---Lade-das-erste-Programm)

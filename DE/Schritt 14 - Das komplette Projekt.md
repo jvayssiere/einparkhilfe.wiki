@@ -13,8 +13,8 @@ Der Schaltkreis bleibt der gleiche, das vollständige Programm findest du unten.
 Da der Programmcode etwas länger ist, findest du ihn hier [direkt im Repository](https://github.com/jvayssiere/einparkhilfe/blob/master/einparkhilfe_complete/einparkhilfe_komplett.ino).
 
 
-**Wiring diagram**
+### Schaltkreis:
 [![Schaltkreis Schritt 13](Images/step13_wiring_diagram.png)](Images/step13_wiring_diagram.png)
 
-**Troubleshooting tips:**
+### Tipps zur Fehlerbehebung
 * 
