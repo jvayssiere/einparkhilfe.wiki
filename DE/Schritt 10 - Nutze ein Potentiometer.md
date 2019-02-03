@@ -104,7 +104,7 @@ void loop() {
     digitalWrite (LED_GELB, LOW);
     digitalWrite (LED_ROT, HIGH);
     Serial.print("Summer ist an. Rote LED ist an.");
-    tone(SUMMER, 440); // Summer ist an
+    tone(SUMMER, frequenz); // Summer ist an
   } else if ((distanz >= 10) && (distanz < 50)) {
     // Yellow LED is on, all other LEDs are off
     digitalWrite (LED_GRUEN, LOW);
