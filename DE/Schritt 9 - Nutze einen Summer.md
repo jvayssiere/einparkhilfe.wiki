@@ -45,7 +45,7 @@ void setup() {
 // und gibt sie als 'int' (Ganzzahl) zurück.
 
 // Die Deklaration der Funktion mit 'int messeDistanz() { ... }' drückt aus,
-// dass diese Funktion einen Wert vom Typ int zurück gibt
+// dass diese Funktion einen Wert vom Typ int (eine Ganzzahl) zurück gibt
 int messeDistanz() {
   // Hier wird die Messung angestossen,
   // indem der Trigger Pin für 15 Mikrosekunden auf HIGH geschaltet wird.

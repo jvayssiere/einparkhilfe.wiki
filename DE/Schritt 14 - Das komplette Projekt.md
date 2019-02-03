@@ -1,6 +1,7 @@
 Wenn alle bisherigen Kompontenten funktionieren, kannst du nun alles zu einem fertigen Programm zusammenbringen.
 
-Der Schaltkreis bleibt der gleiche, das vollständige Programm findest du unten. Im Programmcode findest du noch jede Menge (hoffentlich nützliche) Kommentare und Details.
+Der Schaltkreis bleibt der gleiche, das vollständige Programm findest du unten.
+Im Programmcode findest du noch jede Menge (hoffentlich nützliche) Kommentare und Details.
 
 ### Folge den Schritten:
 

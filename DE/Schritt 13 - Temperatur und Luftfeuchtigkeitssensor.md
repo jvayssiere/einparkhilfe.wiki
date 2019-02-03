@@ -53,7 +53,7 @@ void uebertrageWerte() {
   Serial.print(millis());
   Serial.println(" ms seit dem Start.");
   Serial.print("Temperatur: ");
-  Serial.print(temperature);
+  Serial.print(temperatur);
   Serial.println(" °C.");
   Serial.print("Luftfeuchtigkeit: ");
   Serial.print(luftfeuchtigkeit);
