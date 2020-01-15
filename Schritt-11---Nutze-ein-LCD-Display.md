@@ -10,7 +10,7 @@ damit wir die gemessenen Werte auch ohne angeschlossenen Laptop ausgeben können
    * `SCL` am LCD Display -> `A5` am Arduino
 1. Lade [die Zip Datei für die benötigte Bibliothek](https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library/archive/master.zip) herunter.
 1. Wähle im Menü `Sketch` -> `Library importieren` -> `Add Library` und wähle die Datei aus, die du gerade heruntergeladen hast.
-1. Im Menü `Datei` -> `Beispiele` sollte nun ein neuer Ordner mit Beispielen für das LCD Display erschienen sein.
+1. Im Menü `Datei` -> `Beispiele` sollte nun ein neuer Ordner mit Beispielen für das LCD Display erschienen sein. Die Beispiele von eingebundenen Bibliotheken findest du **ganz unten** im Beispielmenü. Nutze den kleinen Pfeil am unteren Ende des Menüs, um zu scrollen.
     * Mit dem Beispiel `Arduino-LiquidCrystal-I2C-Library` -> `HelloWorld` kannst du testen, ob das Display funktioniert.
     * Öffne das Beispiel einfach und lade es auf den Arduino.
 1. Schau dir das Programm an und versuche zu verstehen, wie die Nutzung des LCD Displays funktioniert.
